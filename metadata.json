@@ -1,0 +1,5 @@
+{
+  "name": "C# & .NET Interview Prep",
+  "description": "An interactive web application to help users practice for C# and .NET technical interviews. It provides AI-generated topic summaries, code examples, and multiple-choice quizzes.",
+  "requestFramePermissions": []
+}
